@@ -1,0 +1,612 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		111F2F0C17F75D8D9C0B0C9A /* NeighborAvatarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CFCEA6A38C820EC2F4174C6 /* NeighborAvatarView.swift */; };
+		2303BF8ACD493030893A9B10 /* BlockBookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00FBDBF6BAB1B178AF372DF /* BlockBookApp.swift */; };
+		5CE69938CBF5449207434547 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAF864CCFF48C059089F700A /* Assets.xcassets */; };
+		5DD53F0DA163101ABC15BC6D /* AddNeighborView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DBB26E6F3B4C10FFA5B533A /* AddNeighborView.swift */; };
+		5EEC61B5B8BE5269434A592C /* Neighbor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5A466D2AED458C1CD89B58C /* Neighbor.swift */; };
+		650EB2D0544B1D362A77B243 /* BlockBookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0FA00D248946DA80B070B65 /* BlockBookTests.swift */; };
+		659D613A778227A0A1F565F8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E0E9A243BAC3085ACDBBFA /* ContentView.swift */; };
+		9589111E96F410F3E4D3D1BF /* NeighborMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D21DD206031CCE77BA0DED2 /* NeighborMapView.swift */; };
+		994A5771085D83AC60B6DD48 /* EditNeighborView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B8D33A9CB07784E57CFAE20 /* EditNeighborView.swift */; };
+		B999BA3F844145BF40AF0FED /* NeighborDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05CFA27C5CE43349AE99F3FF /* NeighborDetailView.swift */; };
+		D5674C93B458BAF9CD0880E4 /* AddNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01EC6BFA7AA4880F25B76D69 /* AddNoteView.swift */; };
+		F54C039137D0EF9572272E3A /* BlockBookUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B206E58015F122006B5AB71 /* BlockBookUITests.swift */; };
+		F8D9E222E0132C10C26718A6 /* NeighborListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6E1F9ACEDA721591C2446A3 /* NeighborListView.swift */; };
+		FD76818EFDAB933F602DA668 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A03958526EAE7686BB49A0 /* Note.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7934F5FBCFCDDA486F907D9D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9DD7D55512ED66BFD3AF1D82 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE067C14D89742C7B621033;
+			remoteInfo = BlockBook;
+		};
+		D24447C2EC9CE9A91CC134EF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9DD7D55512ED66BFD3AF1D82 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE067C14D89742C7B621033;
+			remoteInfo = BlockBook;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01EC6BFA7AA4880F25B76D69 /* AddNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNoteView.swift; sourceTree = "<group>"; };
+		05CFA27C5CE43349AE99F3FF /* NeighborDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeighborDetailView.swift; sourceTree = "<group>"; };
+		09B80819D729F73C90443017 /* BlockBookUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BlockBookUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D21DD206031CCE77BA0DED2 /* NeighborMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeighborMapView.swift; sourceTree = "<group>"; };
+		4B313653AED83F7B605FB056 /* BlockBook.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BlockBook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CFCEA6A38C820EC2F4174C6 /* NeighborAvatarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeighborAvatarView.swift; sourceTree = "<group>"; };
+		7DBB26E6F3B4C10FFA5B533A /* AddNeighborView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNeighborView.swift; sourceTree = "<group>"; };
+		84E0E9A243BAC3085ACDBBFA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8B8D33A9CB07784E57CFAE20 /* EditNeighborView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditNeighborView.swift; sourceTree = "<group>"; };
+		96CA451D1A8567D91A92AB5C /* BlockBookTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = BlockBookTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9B206E58015F122006B5AB71 /* BlockBookUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockBookUITests.swift; sourceTree = "<group>"; };
+		A00FBDBF6BAB1B178AF372DF /* BlockBookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockBookApp.swift; sourceTree = "<group>"; };
+		A2A03958526EAE7686BB49A0 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		A5A466D2AED458C1CD89B58C /* Neighbor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Neighbor.swift; sourceTree = "<group>"; };
+		AAF864CCFF48C059089F700A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AEF7D220CA08B66DD9E86AC8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B0FA00D248946DA80B070B65 /* BlockBookTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlockBookTests.swift; sourceTree = "<group>"; };
+		D6E1F9ACEDA721591C2446A3 /* NeighborListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeighborListView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		09CFEC30B3C98515B4C33D03 /* BlockBook */ = {
+			isa = PBXGroup;
+			children = (
+				AAF864CCFF48C059089F700A /* Assets.xcassets */,
+				AEF7D220CA08B66DD9E86AC8 /* Info.plist */,
+				F4D5A9CCA17B7BE8E8AD3FAD /* App */,
+				CDDC90366F6F583C42B25A86 /* Models */,
+				FBE12AF0FBD148B0E42A415B /* Views */,
+			);
+			path = BlockBook;
+			sourceTree = "<group>";
+		};
+		466944628F427E0257F48BB3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B313653AED83F7B605FB056 /* BlockBook.app */,
+				96CA451D1A8567D91A92AB5C /* BlockBookTests.xctest */,
+				09B80819D729F73C90443017 /* BlockBookUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		94FA3B0D741CEDE7E2001EF2 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				3D21DD206031CCE77BA0DED2 /* NeighborMapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		AC0F781C2912DAD94A1D79BE = {
+			isa = PBXGroup;
+			children = (
+				09CFEC30B3C98515B4C33D03 /* BlockBook */,
+				E49D0996358D33FE38FC2393 /* BlockBookTests */,
+				BCE6CCE8A7B3102665C522A5 /* BlockBookUITests */,
+				466944628F427E0257F48BB3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BCE6CCE8A7B3102665C522A5 /* BlockBookUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9B206E58015F122006B5AB71 /* BlockBookUITests.swift */,
+			);
+			path = BlockBookUITests;
+			sourceTree = "<group>";
+		};
+		CDDC90366F6F583C42B25A86 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A5A466D2AED458C1CD89B58C /* Neighbor.swift */,
+				A2A03958526EAE7686BB49A0 /* Note.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D4809464C37BFEABCF0A0372 /* Neighbors */ = {
+			isa = PBXGroup;
+			children = (
+				7DBB26E6F3B4C10FFA5B533A /* AddNeighborView.swift */,
+				8B8D33A9CB07784E57CFAE20 /* EditNeighborView.swift */,
+				4CFCEA6A38C820EC2F4174C6 /* NeighborAvatarView.swift */,
+				05CFA27C5CE43349AE99F3FF /* NeighborDetailView.swift */,
+				D6E1F9ACEDA721591C2446A3 /* NeighborListView.swift */,
+			);
+			path = Neighbors;
+			sourceTree = "<group>";
+		};
+		E49D0996358D33FE38FC2393 /* BlockBookTests */ = {
+			isa = PBXGroup;
+			children = (
+				B0FA00D248946DA80B070B65 /* BlockBookTests.swift */,
+			);
+			path = BlockBookTests;
+			sourceTree = "<group>";
+		};
+		F4D5A9CCA17B7BE8E8AD3FAD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A00FBDBF6BAB1B178AF372DF /* BlockBookApp.swift */,
+				84E0E9A243BAC3085ACDBBFA /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FBE12AF0FBD148B0E42A415B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				94FA3B0D741CEDE7E2001EF2 /* Map */,
+				D4809464C37BFEABCF0A0372 /* Neighbors */,
+				FCB784BAABC15B8D463A1C5E /* Notes */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FCB784BAABC15B8D463A1C5E /* Notes */ = {
+			isa = PBXGroup;
+			children = (
+				01EC6BFA7AA4880F25B76D69 /* AddNoteView.swift */,
+			);
+			path = Notes;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8FE067C14D89742C7B621033 /* BlockBook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A2117A395AA9F221FFD03ED /* Build configuration list for PBXNativeTarget "BlockBook" */;
+			buildPhases = (
+				162F7E8062356CBD6025A29A /* Sources */,
+				44D47CE5486DB67986F827E5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BlockBook;
+			packageProductDependencies = (
+			);
+			productName = BlockBook;
+			productReference = 4B313653AED83F7B605FB056 /* BlockBook.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BE0E8571135C700B6893372A /* BlockBookTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A4BE2E198FE2A161E464295 /* Build configuration list for PBXNativeTarget "BlockBookTests" */;
+			buildPhases = (
+				551CCCD199C216C1C4BC9F4D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ECAD3CD526C4EB64C33F4B72 /* PBXTargetDependency */,
+			);
+			name = BlockBookTests;
+			packageProductDependencies = (
+			);
+			productName = BlockBookTests;
+			productReference = 96CA451D1A8567D91A92AB5C /* BlockBookTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F23D5D8D259B82678E6EAD28 /* BlockBookUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6646CB0ADDECAA8B5EA062DA /* Build configuration list for PBXNativeTarget "BlockBookUITests" */;
+			buildPhases = (
+				B3A5D1E315AF16F8DF73B01C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1B112A36D3A578865C1A41CA /* PBXTargetDependency */,
+			);
+			name = BlockBookUITests;
+			packageProductDependencies = (
+			);
+			productName = BlockBookUITests;
+			productReference = 09B80819D729F73C90443017 /* BlockBookUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9DD7D55512ED66BFD3AF1D82 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					8FE067C14D89742C7B621033 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					F23D5D8D259B82678E6EAD28 = {
+						TestTargetID = 8FE067C14D89742C7B621033;
+					};
+				};
+			};
+			buildConfigurationList = 13375C55B21CFA665283CBBC /* Build configuration list for PBXProject "BlockBook" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AC0F781C2912DAD94A1D79BE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8FE067C14D89742C7B621033 /* BlockBook */,
+				BE0E8571135C700B6893372A /* BlockBookTests */,
+				F23D5D8D259B82678E6EAD28 /* BlockBookUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		44D47CE5486DB67986F827E5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5CE69938CBF5449207434547 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		162F7E8062356CBD6025A29A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DD53F0DA163101ABC15BC6D /* AddNeighborView.swift in Sources */,
+				D5674C93B458BAF9CD0880E4 /* AddNoteView.swift in Sources */,
+				2303BF8ACD493030893A9B10 /* BlockBookApp.swift in Sources */,
+				659D613A778227A0A1F565F8 /* ContentView.swift in Sources */,
+				994A5771085D83AC60B6DD48 /* EditNeighborView.swift in Sources */,
+				5EEC61B5B8BE5269434A592C /* Neighbor.swift in Sources */,
+				111F2F0C17F75D8D9C0B0C9A /* NeighborAvatarView.swift in Sources */,
+				B999BA3F844145BF40AF0FED /* NeighborDetailView.swift in Sources */,
+				F8D9E222E0132C10C26718A6 /* NeighborListView.swift in Sources */,
+				9589111E96F410F3E4D3D1BF /* NeighborMapView.swift in Sources */,
+				FD76818EFDAB933F602DA668 /* Note.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		551CCCD199C216C1C4BC9F4D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				650EB2D0544B1D362A77B243 /* BlockBookTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3A5D1E315AF16F8DF73B01C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F54C039137D0EF9572272E3A /* BlockBookUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1B112A36D3A578865C1A41CA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FE067C14D89742C7B621033 /* BlockBook */;
+			targetProxy = D24447C2EC9CE9A91CC134EF /* PBXContainerItemProxy */;
+		};
+		ECAD3CD526C4EB64C33F4B72 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FE067C14D89742C7B621033 /* BlockBook */;
+			targetProxy = 7934F5FBCFCDDA486F907D9D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		433A5E7E4FE94F252DF4DC56 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		434220BD0CDF955D9A8634B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BlockBook/BlockBook.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = BlockBook/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.blockbook.BlockBook;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8D743BE70A5CF0DF885058B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.blockbook.BlockBookTests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BlockBook.app/BlockBook";
+			};
+			name = Debug;
+		};
+		9667B708D05198AAAB061A83 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BlockBook/BlockBook.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = BlockBook/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.blockbook.BlockBook;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A58757906840EF5C586818BC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		C199F3C9A8557850C80AE50D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.blockbook.BlockBookUITests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BlockBook;
+			};
+			name = Debug;
+		};
+		C4E797C08FF4B98411EBB5BB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.blockbook.BlockBookUITests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BlockBook;
+			};
+			name = Release;
+		};
+		CA3A2349618CC90D24384D9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.blockbook.BlockBookTests;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BlockBook.app/BlockBook";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13375C55B21CFA665283CBBC /* Build configuration list for PBXProject "BlockBook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A58757906840EF5C586818BC /* Debug */,
+				433A5E7E4FE94F252DF4DC56 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1A2117A395AA9F221FFD03ED /* Build configuration list for PBXNativeTarget "BlockBook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9667B708D05198AAAB061A83 /* Debug */,
+				434220BD0CDF955D9A8634B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6646CB0ADDECAA8B5EA062DA /* Build configuration list for PBXNativeTarget "BlockBookUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C199F3C9A8557850C80AE50D /* Debug */,
+				C4E797C08FF4B98411EBB5BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6A4BE2E198FE2A161E464295 /* Build configuration list for PBXNativeTarget "BlockBookTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8D743BE70A5CF0DF885058B6 /* Debug */,
+				CA3A2349618CC90D24384D9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9DD7D55512ED66BFD3AF1D82 /* Project object */;
+}
